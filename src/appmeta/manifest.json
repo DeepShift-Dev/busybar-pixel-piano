@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.deepshift-dev.pxlpiano",
+  "name": "Pixel Piano",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Which keys make that chord or scale? Dial it in and the notes light up on a two-octave pixel piano.",
+  "author": "DeepShift-Dev",
+  "heap_size_kib": 128
+}

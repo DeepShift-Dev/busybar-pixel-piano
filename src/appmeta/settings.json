@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "names": {
+      "type": "enum",
+      "label": "Note names",
+      "description": "By key spells notes the way the key does: Db major, C# minor. Sharps or Flats give every piano key one fixed name.",
+      "default": "key",
+      "options": [
+        {
+          "value": "key",
+          "label": "By key"
+        },
+        {
+          "value": "sharps",
+          "label": "Sharps"
+        },
+        {
+          "value": "flats",
+          "label": "Flats"
+        }
+      ]
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "Start/Pause plays the lit notes, one after another.",
+      "default": true
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "default": "once",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ]
+    }
+  }
+}
